@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SwiftBite Studio — 30,000-Order Micro-Effects</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <h1>SwiftBite Studio (30,000 Orders)</h1>
+        <p class="subtitle">Shimmer loading transitions, custom toast panels &amp; modular micro-interactions</p>
+      </div>
+      <button id="refresh-btn" type="button" class="btn-micro">Simulate 30K Refresh</button>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <p id="perf-status" class="perf-status" aria-live="polite"></p>
+    <section id="cards-grid" class="cards-grid" aria-label="Order Cards"></section>
+  </main>
+
+  <div id="toast-panel" class="toast-panel" role="status" aria-live="polite" aria-hidden="true">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="toast-text">Order dispatched!</span>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

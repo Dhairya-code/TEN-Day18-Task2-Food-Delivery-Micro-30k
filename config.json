@@ -1,0 +1,8 @@
+{
+  "appName": "SwiftBite Studio 30K",
+  "port": 3024,
+  "totalRecords": 30000,
+  "pageSize": 24,
+  "toastDurationMs": 2600,
+  "maxMessageLength": 120
+}
